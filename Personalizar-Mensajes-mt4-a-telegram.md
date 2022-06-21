@@ -29,8 +29,10 @@ U+(Code); | U+1F7E9; 🟩 🟦 U+1F7E6; |  
 
 
 ## Ejemplo de Uso
+![image](https://user-images.githubusercontent.com/91036858/174693743-730122f3-3ef5-4b38-b560-b9f5f957c5c1.png)
 
-![image](https://user-images.githubusercontent.com/91036858/174691919-bf46f9ab-0485-4254-965a-c12c5452e3e2.png)
+![image](https://user-images.githubusercontent.com/91036858/174693715-6cb5598a-ee52-4a9c-bd07-ecf6b572831b.png)
+
 
 
 
