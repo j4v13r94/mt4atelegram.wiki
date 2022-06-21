@@ -7,7 +7,7 @@ En  está sección estaré dejando una guía para que puedas instalar el Bot de 
 
 Abrimos la terminal de comercio de nuestra preferencia ahora vamos en **archivos -> Abrir carpeta datos** 
 
-Ahora vamos a ver una lista de carpeta Vamos a ingresar en mql4  posteriormente Vamos a ingresar a **Experts **
+Ahora vamos a ver una lista de carpeta Vamos a ingresar en mql4  posteriormente Vamos a ingresar a **Experts**
 \MQL4\Experts
 Vamos a copiar el archivo descargado dentro de la carpeta.
 
