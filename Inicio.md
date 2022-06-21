@@ -13,7 +13,7 @@ Vamos a copiar el archivo descargado dentro de la carpeta.
 
 Volvemos a nuestra plataforma **Ctrl + N**
 
-![image](https://user-images.githubusercontent.com/91036858/174901870-f4648ef5-0335-4ee5-b26c-f74f057bd8fb.png)
+![image](https://user-images.githubusercontent.com/91036858/174903832-9c91d535-f164-47d4-b786-15a0646d6f30.png)
 
 
 Ahora en asesor experto hacemos clic derecho y actualizamos
