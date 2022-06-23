@@ -4,7 +4,7 @@ En  está sección estaré dejando una guía para que puedas instalar el Bot de 
 
  Primero vamos a descargar el bot .
  una vez que ya tengamos a disposición el archivo de extensión  .ex4
-
+## **[Descargar](https://drive.google.com/file/d/1nbE46EtTX893R8kE8-CTcD0gq7evgIoz/view?usp=sharing)**
 Abrimos la terminal de comercio de nuestra preferencia ahora vamos en **archivos -> Abrir carpeta datos** 
 
 Ahora vamos a ver una lista de carpeta Vamos a ingresar en mql4  posteriormente Vamos a ingresar a **Experts**
