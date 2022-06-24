@@ -29,3 +29,6 @@ Ahora en asesor experto hacemos clic derecho y actualizamos
  ingresamos lo siguiente : https://api.telegram.org/
 
 ![image](https://user-images.githubusercontent.com/91036858/174901449-ec8e880a-a864-4b70-9158-bfa9cbf3d4e6.png)
+
+
+**[Canal Demo](https://t.me/recibirdemetatrader)**
